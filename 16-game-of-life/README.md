@@ -1,14 +1,41 @@
-# Conway's Game of Life
+﻿# Conway Game of Life
 
-A small Java implementation of the cellular automaton. Each generation is computed from the previous grid using the standard birth and survival rules. Edges are treated as empty space.
+This guide starts with downloading the project and ends with running it. Follow the steps in order; no programming experience is required.
 
-## Requirements and run
-- Java JDK 11 or newer.
-- Compile: `javac Main.java`
-- Run: `java Main [height] [width] [steps]` (defaults: 20, 40, 100).
-- Stop early with Ctrl+C. The terminal clear sequence works in most modern terminals.
+## 1. Download the project
+1. Open the [SAMYAR LABS repository](https://github.com/samyaroprogram/SAMYAR-Labs).
+2. Click the green **Code** button.
+3. Select **Download ZIP** and wait for the download to finish.
+4. Right-click the downloaded ZIP file, choose **Extract All...**, then click **Extract**.
 
-## Manual checks
-- Run `java Main 10 20 5` and confirm six generations are displayed.
-- Use invalid dimensions such as `java Main 2 20 5`; usage should appear and exit code should be 2.
-- Review `next`: a live cell survives with 2 or 3 neighbors; a dead cell is born with exactly 3.
+## 2. Open this project's folder
+1. Open the extracted folder, usually named SAMYAR-Labs-main.
+2. Open the **16-game-of-life** folder. You should see this project's files here.
+3. When this guide asks you to open CMD: click the File Explorer address bar while inside this folder, type cmd, and press Enter. Command Prompt opens in the current folder.
+4. Enter the commands below in that CMD window. You do not need to type the folder path manually.
+
+## 3. Requirements
+Java Development Kit (JDK) 17 or newer.
+
+## 4. Run the project
+1. In the CMD window opened inside this project folder, run these commands in order:
+```powershell
+javac Main.java
+java Main
+```
+
+## 5. How to use it
+The program creates a random grid and prints generations. Syntax: java Main [height] [width] [steps]. Example: java Main 10 30 20 creates a 10-by-30 grid for 20 generations.
+
+## 6. Test the project
+To run the available checks, enter this command in the same CMD window:
+```powershell
+java Main 10 30 20
+```
+
+## 7. Troubleshooting
+If javac is not recognized, install a JDK and add its bin folder to PATH. For best display, use Windows Terminal.
+
+---
+
+[Persian guide](README.fa.md) | [Back to project index](../README.md)

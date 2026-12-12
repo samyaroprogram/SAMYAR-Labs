@@ -2,6 +2,14 @@
 
 A multilingual collection of 24 practical software projects. Each project is maintained in its own folder and includes English and Persian documentation, setup instructions, and tests or a manual checklist.
 
+## Start Here (Windows)
+
+1. Open a project in the index below.
+2. Open its `README.md` (English) or `README.fa.md` (Persian) guide.
+3. Follow the download and extraction steps. Each guide gives the exact folder name and run command.
+4. For command-line projects, open the project folder in File Explorer, click the address bar, type `cmd`, and press Enter. Run the listed commands in that window.
+5. For browser projects, double-click `index.html`; no CMD window is needed.
+
 ## Project Index
 
 | # | Project | Language | Category | Documentation |

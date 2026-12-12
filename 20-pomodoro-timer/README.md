@@ -1,15 +1,37 @@
-# Pomodoro Timer
+﻿# Pomodoro Timer
 
-A lightweight Tkinter focus timer with configurable work and break lengths, start, pause, reset, and an audible completion bell.
+This guide starts with downloading the project and ends with running it. Follow the steps in order; no programming experience is required.
 
-## Requirements and run
-- Python 3.10 or newer with Tkinter available.
-- Run `python main.py`.
-- Default sessions are 25 minutes of work and 5 minutes of break.
+## 1. Download the project
+1. Open the [SAMYAR LABS repository](https://github.com/samyaroprogram/SAMYAR-Labs).
+2. Click the green **Code** button.
+3. Select **Download ZIP** and wait for the download to finish.
+4. Right-click the downloaded ZIP file, choose **Extract All...**, then click **Extract**.
 
-## Manual checks
-- Start the timer and confirm the display counts down once per second.
-- Pause, wait, and confirm the remaining time stays fixed.
-- Reset and confirm the active phase returns to its configured duration.
-- Set short work/break values (1 minute minimum) and confirm phase switches and bell.
-- Close the window while paused and confirm the process exits normally.
+## 2. Open this project's folder
+1. Open the extracted folder, usually named SAMYAR-Labs-main.
+2. Open the **20-pomodoro-timer** folder. You should see this project's files here.
+3. When this guide asks you to open CMD: click the File Explorer address bar while inside this folder, type cmd, and press Enter. Command Prompt opens in the current folder.
+4. Enter the commands below in that CMD window. You do not need to type the folder path manually.
+
+## 3. Requirements
+Python 3.10 or newer with Tkinter.
+
+## 4. Run the project
+1. In the CMD window opened inside this project folder, run these commands in order:
+```powershell
+python main.py
+```
+
+## 5. How to use it
+A timer window opens. Defaults are 25 minutes of focus and 5 minutes of break. Use Start, Pause, and Reset. A bell sounds when a phase ends.
+
+## 6. Test the project
+Manual GUI test
+
+## 7. Troubleshooting
+If the window does not open, check that Tkinter is included in Python. If python is not recognized, install Python and enable Add Python to PATH.
+
+---
+
+[Persian guide](README.fa.md) | [Back to project index](../README.md)

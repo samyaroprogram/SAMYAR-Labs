@@ -1,18 +1,37 @@
-# Breakout Arcade (JavaScript)
+﻿# Breakout Arcade
 
-A responsive canvas Breakout game with keyboard controls, brick collisions, score, lives, pause, and replay. No libraries or build step are needed.
+This guide starts with downloading the project and ends with running it. Follow the steps in order; no programming experience is required.
 
-## Requirements and run
-- Any modern browser
-- Open `index.html` directly, or serve this folder with `python -m http.server 8000` and visit `http://localhost:8000`.
+## 1. Download the project
+1. Open the [SAMYAR LABS repository](https://github.com/samyaroprogram/SAMYAR-Labs).
+2. Click the green **Code** button.
+3. Select **Download ZIP** and wait for the download to finish.
+4. Right-click the downloaded ZIP file, choose **Extract All...**, then click **Extract**.
 
-## Controls
-- Left / Right arrows or A / D: move paddle
-- Space: launch ball or restart after a game
-- P: pause / resume
+## 2. Open this project's folder
+1. Open the extracted folder, usually named SAMYAR-Labs-main.
+2. Open the **04-breakout** folder. You should see this project's files here.
+3. When this guide asks you to open CMD: click the File Explorer address bar while inside this folder, type cmd, and press Enter. Command Prompt opens in the current folder.
+4. Enter the commands below in that CMD window. You do not need to type the folder path manually.
 
-## Manual test checklist
-- Paddle stays inside the playfield.
-- Ball bounces off walls and paddle; bricks disappear and add points.
-- Losing the ball reduces lives; zero lives ends the game.
-- Clearing all bricks wins; pause and restart work.
+## 3. Requirements
+A modern browser such as Chrome, Edge, or Firefox. No programming language installation is needed.
+
+## 4. Run the project
+1. Find `index.html` in this folder and double-click it. Your browser opens the project. CMD is not required.
+```text
+Double-click index.html
+```
+
+## 5. How to use it
+Double-click index.html. Use Left/Right arrows or A/D to move, Space to launch/restart, and P to pause.
+
+## 6. Test the project
+Manual test in browser
+
+## 7. Troubleshooting
+If the page is blank, keep index.html, game.js, and style.css together and open index.html in a modern browser.
+
+---
+
+[Persian guide](README.fa.md) | [Back to project index](../README.md)

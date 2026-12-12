@@ -1,13 +1,37 @@
-# Typing Sprint
+﻿# Typing Sprint
 
-A dependency-free browser typing trainer with live words-per-minute, character accuracy, elapsed time, and randomized practice passages.
+This guide starts with downloading the project and ends with running it. Follow the steps in order; no programming experience is required.
 
-## Run
-Open `index.html` in a modern browser. No installation or server is needed. Type in the text box; the session ends when the passage is complete. Select **New passage** to restart.
+## 1. Download the project
+1. Open the [SAMYAR LABS repository](https://github.com/samyaroprogram/SAMYAR-Labs).
+2. Click the green **Code** button.
+3. Select **Download ZIP** and wait for the download to finish.
+4. Right-click the downloaded ZIP file, choose **Extract All...**, then click **Extract**.
 
-## Manual checks
-- Open the page and confirm the passage appears.
-- Type matching characters and confirm they highlight as correct.
-- Type an incorrect character and confirm it is marked separately.
-- Confirm WPM, accuracy, and elapsed time update while typing.
-- Finish a passage; input should disable until a new passage is selected.
+## 2. Open this project's folder
+1. Open the extracted folder, usually named SAMYAR-Labs-main.
+2. Open the **21-typing-trainer** folder. You should see this project's files here.
+3. When this guide asks you to open CMD: click the File Explorer address bar while inside this folder, type cmd, and press Enter. Command Prompt opens in the current folder.
+4. Enter the commands below in that CMD window. You do not need to type the folder path manually.
+
+## 3. Requirements
+A modern web browser. No installation is required.
+
+## 4. Run the project
+1. Find `index.html` in this folder and double-click it. Your browser opens the project. CMD is not required.
+```text
+Double-click index.html
+```
+
+## 5. How to use it
+Open index.html. Type the displayed passage in the input box. Words per minute, accuracy, and elapsed time update live. Select New passage for another round.
+
+## 6. Test the project
+Manual test in browser
+
+## 7. Troubleshooting
+If the passage is missing, keep app.js and style.css beside index.html and use a modern browser.
+
+---
+
+[Persian guide](README.fa.md) | [Back to project index](../README.md)
